@@ -1,0 +1,264 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: #f1f5f9;
+    line-height: 1.7;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 9%;
+    background: #0b1020;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span, .hero h2 span {
+    color: #a78bfa;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a, .social-link {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover, .social-link:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    min-height: 570px;
+    padding: 100px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    background: radial-gradient(circle at 85% 30%, #252052, #0b1020 55%);
+}
+
+.greeting, .section-label {
+    color: #a78bfa;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 65px);
+    margin: 12px 0;
+}
+
+.hero h2 {
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.intro {
+    max-width: 550px;
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8b5cf6;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #7c3aed;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid #64748b;
+}
+
+.hero-card {
+    min-width: 250px;
+    padding: 45px 25px;
+    text-align: center;
+    background: #151d32;
+    border: 1px solid #343451;
+    border-radius: 18px;
+}
+
+.code-icon {
+    font-size: 65px;
+    color: #a78bfa;
+    font-weight: bold;
+}
+
+.hero-card p {
+    color: #94a3b8;
+    margin-top: 10px;
+}
+
+.section {
+    padding: 85px 9%;
+    text-align: center;
+    scroll-margin-top: 75px;
+}
+
+.section h2 {
+    font-size: 34px;
+    margin: 10px 0 20px;
+}
+
+.section-description {
+    max-width: 750px;
+    margin: auto;
+    color: #94a3b8;
+}
+
+#skills {
+    background: #11182a;
+}
+
+.skills-grid, .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.skill {
+    background: #1b2540;
+    border: 1px solid #303d5a;
+    border-radius: 8px;
+    padding: 17px;
+    transition: 0.3s;
+}
+
+.skill:hover, .project-card:hover {
+    border-color: #a78bfa;
+    transform: translateY(-5px);
+}
+
+.projects-grid {
+    grid-template-columns: repeat(3, 1fr);
+    text-align: left;
+}
+
+.project-card {
+    background: #151d32;
+    padding: 27px;
+    border: 1px solid #303d5a;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project-number {
+    color: #a78bfa;
+    font-size: 13px;
+}
+
+.project-card h3 {
+    margin: 15px 0;
+}
+
+.project-card p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.tags {
+    margin-top: 20px;
+    color: #c4b5fd;
+    font-size: 12px;
+}
+
+.contact {
+    background: #11182a;
+}
+
+.contact p {
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+.social-link {
+    margin: 12px;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+}
+
+@media (max-width: 800px) {
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 65px;
+    }
+
+    .hero-card {
+        width: 100%;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+}
+
+@media (max-width: 500px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+}
