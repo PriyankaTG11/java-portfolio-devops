@@ -45,6 +45,12 @@ pipeline {
                 sh 'mvn -B package -DskipTests'
             }
         }
+        stage('Archive Artifact') {
+            steps {
+                archiveArtifacts artifacts: 'target/*.jar',
+                                 fingerprint: true
+            }
+        }
     }
 
     post {
