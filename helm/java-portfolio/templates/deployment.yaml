@@ -1,0 +1,35 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: java-portfolio
+  labels:
+    app: java-portfolio
+
+spec:
+  replicas: {{ .Values.replicaCount }}
+
+  selector:
+    matchLabels:
+      app: java-portfolio
+
+  template:
+    metadata:
+      labels:
+        app: java-portfolio
+
+    spec:
+      containers:
+        - name: java-portfolio
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+
+          ports:
+            - containerPort: 8080
+
+          env:
+            - name: JAVA_TOOL_OPTIONS
+              value: {{ .Values.javaToolOptions | quote }}
+
+          resources:
+            {{- toYaml .Values.resources | nindent 12 }}
