@@ -9,3 +9,8 @@ variable "instance_type" {
   type        = string
   default     = "t3.small"
 }
+
+variable "ssh_cidr" {
+  description = "Your public IP address with /32 for SSH access"
+  type        = string
+}
