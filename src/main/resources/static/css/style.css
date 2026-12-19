@@ -262,3 +262,74 @@ footer {
         padding: 60px 6%;
     }
 }
+
+/* DevOps Implementation Section */
+
+.devops-section {
+    background: #0b1020;
+}
+
+.devops-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.devops-card {
+    background: #151d32;
+    border: 1px solid #303d5a;
+    border-radius: 12px;
+    padding: 28px;
+    transition: 0.3s;
+}
+
+.devops-card:hover {
+    border-color: #a78bfa;
+    transform: translateY(-5px);
+}
+
+.devops-icon {
+    display: inline-block;
+    color: #a78bfa;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.devops-card h3 {
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.devops-card p {
+    color: #94a3b8;
+    font-size: 14px;
+    min-height: 100px;
+}
+
+.devops-card .tags {
+    line-height: 1.8;
+}
+
+.devops-footer {
+    margin-top: 40px;
+}
+
+.devops-footer p {
+    color: #94a3b8;
+    margin-bottom: 18px;
+}
+
+@media (max-width: 800px) {
+    .devops-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .devops-grid {
+        grid-template-columns: 1fr;
+    }
+}

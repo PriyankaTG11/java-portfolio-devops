@@ -51,3 +51,17 @@ Thumbs.db
 # Environment and secrets
 .env
 application-local.properties
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Downloaded tools
+get_helm.sh
+kubectl
+kubectl.sha256
+
+# Nested duplicate repository
+/java-portfolio-devops/
